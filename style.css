@@ -1,0 +1,396 @@
+/* Color Palette */
+:root {
+    --soft-pink: #FFDDE2; /* Light, elegant pink */
+    --accent-pink: #FF8BA7; /* Slightly deeper pink for accents */
+    --dark-text: #333333;
+    --light-text: #FFFFFF;
+    --background-cream: #FFFBFB; /* Off-white for background */
+    --shadow-color: rgba(255, 139, 167, 0.3); /* Pink shadow */
+}
+
+/* Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-text);
+    background-color: var(--background-cream);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+    color: var(--accent-pink);
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--dark-text);
+}
+
+/* Header & Navigation */
+.main-header {
+    background-color: var(--soft-pink);
+    padding: 15px 5%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--dark-text);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: var(--dark-text);
+    font-weight: 600;
+}
+
+/* Buttons (CTA) */
+.cta-button, .primary-cta-btn, .secondary-cta-btn, .add-to-cart-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+
+.cta-button { /* Cart Button in Nav */
+    background-color: var(--accent-pink);
+    color: var(--light-text);
+}
+
+.primary-cta-btn {
+    background-color: var(--accent-pink);
+    color: var(--light-text);
+    display: inline-block;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 6px var(--shadow-color);
+}
+
+.secondary-cta-btn {
+    background-color: transparent;
+    border: 2px solid var(--accent-pink);
+    color: var(--accent-pink);
+    display: inline-block;
+}
+
+.primary-cta-btn:hover, .secondary-cta-btn:hover, .cta-button:hover {
+    background-color: #ffb3c1; /* Lighter shade on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px var(--shadow-color);
+}
+
+.add-to-cart-btn {
+    background-color: var(--soft-pink);
+    color: var(--dark-text);
+    padding: 8px 15px;
+    margin-top: 10px;
+}
+.add-to-cart-btn:hover {
+    background-color: var(--accent-pink);
+    color: var(--light-text);
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 5%;
+    background-color: var(--soft-pink);
+    min-height: 70vh;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    line-height: 1.1;
+    color: var(--dark-text);
+}
+
+.tagline {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+.hero-media {
+    flex: 1;
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Image/Video Placeholders (for styling until media is added) */
+.image-placeholder, .video-placeholder {
+    width: 100%;
+    max-width: 500px;
+    height: 400px;
+    background-color: var(--accent-pink);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--light-text);
+    font-style: italic;
+    font-weight: 600;
+    box-shadow: 0 10px 20px var(--shadow-color);
+    overflow: hidden;
+    /* Placeholder image styling */
+    background-image: url('image/hero-cake.jpg'); /* Replace with a real path */
+    background-size: cover;
+    background-position: center;
+    text-shadow: 0 0 5px rgba(0,0,0,0.5);
+}
+
+/* General Section Styling */
+section {
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--accent-pink);
+}
+
+/* About Section */
+.about-section {
+    background-color: var(--background-cream);
+    text-align: center;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+/* Featured Menu Section */
+.featured-menu {
+    background-color: var(--soft-pink);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background-color: var(--light-text);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px var(--shadow-color);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    /* Placeholder for actual image: remove or replace with real images */
+    background-color: #f7f7f7;
+}
+
+.product-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.product-card p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--accent-pink);
+    margin-bottom: 10px;
+}
+
+/* Gallery/Video Section */
+.video-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.video-placeholder {
+    /* Reuse placeholder styling but adjust size for video */
+    height: 450px;
+    max-width: 100%;
+    font-size: 1.5rem;
+}
+
+/* Footer */
+.main-footer {
+    background-color: var(--dark-text);
+    color: var(--soft-pink);
+    padding: 40px 5% 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto 30px;
+    gap: 30px;
+}
+
+.footer-content h3 {
+    color: var(--light-text);
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.contact-info a {
+    color: var(--soft-pink);
+}
+.contact-info a:hover {
+    color: var(--light-text);
+}
+
+.newsletter form {
+    display: flex;
+    margin-top: 10px;
+}
+
+.newsletter input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    width: 200px;
+}
+
+.newsletter button {
+    background-color: var(--accent-pink);
+    color: var(--light-text);
+    border-radius: 0 5px 5px 0;
+    padding: 10px 15px;
+    border: none;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 221, 226, 0.2); /* Soft Pink with opacity */
+    font-size: 0.9rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 5%;
+    }
+    
+    .hero-content {
+        margin-bottom: 30px;
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .image-placeholder, .video-placeholder {
+        height: 300px;
+        max-width: 100%;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links li {
+        margin: 5px 10px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .newsletter form {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-header {
+        padding: 10px 5%;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
